@@ -1,0 +1,90 @@
+[
+    {
+        "id": "1",
+        "title": "E-Commerce Mobile App",
+        "description": "A full-featured e-commerce application with payment integration, real-time inventory, and personalized recommendations.",
+        "imageUrl": "https://images.unsplash.com/photo-1563013544-824ae1b704d3?w=800",
+        "technologies": [
+            "Flutter",
+            "Firebase",
+            "Stripe",
+            "GetX"
+        ],
+        "githubUrl": "https://github.com/johndoe/ecommerce-app",
+        "liveUrl": "https://example.com/ecommerce",
+        "category": "Mobile App"
+    },
+    {
+        "id": "2",
+        "title": "Social Media Dashboard",
+        "description": "Analytics dashboard for managing multiple social media accounts with real-time metrics and scheduling features.",
+        "imageUrl": "https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=800",
+        "technologies": [
+            "React",
+            "Node.js",
+            "MongoDB",
+            "Chart.js"
+        ],
+        "githubUrl": "https://github.com/johndoe/social-dashboard",
+        "liveUrl": "https://example.com/dashboard",
+        "category": "Web App"
+    },
+    {
+        "id": "3",
+        "title": "Fitness Tracker",
+        "description": "Mobile fitness application with workout plans, nutrition tracking, and progress analytics.",
+        "imageUrl": "https://images.unsplash.com/photo-1517836357463-d25dfeac3438?w=800",
+        "technologies": [
+            "Flutter",
+            "SQLite",
+            "Charts",
+            "Health API"
+        ],
+        "githubUrl": "https://github.com/johndoe/fitness-tracker",
+        "category": "Mobile App"
+    },
+    {
+        "id": "4",
+        "title": "Task Management System",
+        "description": "Collaborative task management platform with team features, time tracking, and project analytics.",
+        "imageUrl": "https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?w=800",
+        "technologies": [
+            "Vue.js",
+            "Express",
+            "PostgreSQL",
+            "WebSocket"
+        ],
+        "githubUrl": "https://github.com/johndoe/task-manager",
+        "liveUrl": "https://example.com/tasks",
+        "category": "Web App"
+    },
+    {
+        "id": "5",
+        "title": "Weather Forecast App",
+        "description": "Beautiful weather application with detailed forecasts, weather alerts, and location-based recommendations.",
+        "imageUrl": "https://images.unsplash.com/photo-1592210454359-9043f067919b?w=800",
+        "technologies": [
+            "Flutter",
+            "OpenWeather API",
+            "Geolocation",
+            "Animations"
+        ],
+        "githubUrl": "https://github.com/johndoe/weather-app",
+        "category": "Mobile App"
+    },
+    {
+        "id": "6",
+        "title": "AI Chatbot Platform",
+        "description": "Intelligent chatbot platform with NLP capabilities, multi-language support, and analytics dashboard.",
+        "imageUrl": "https://images.unsplash.com/photo-1531746790731-6c087fecd65a?w=800",
+        "technologies": [
+            "Python",
+            "TensorFlow",
+            "React",
+            "FastAPI"
+        ],
+        "githubUrl": "https://github.com/johndoe/ai-chatbot",
+        "liveUrl": "https://example.com/chatbot",
+        "category": "AI/ML"
+    }
+]

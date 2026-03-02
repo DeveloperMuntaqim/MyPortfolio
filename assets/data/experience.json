@@ -1,0 +1,44 @@
+[
+    {
+        "id": "1",
+        "company": "Tech Innovations Inc.",
+        "position": "Senior Flutter Developer",
+        "startDate": "Jan 2022",
+        "endDate": null,
+        "description": "Leading mobile development team in building scalable Flutter applications for Fortune 500 clients.",
+        "responsibilities": [
+            "Architected and developed 5+ production Flutter applications",
+            "Mentored junior developers and conducted code reviews",
+            "Implemented CI/CD pipelines reducing deployment time by 60%",
+            "Collaborated with cross-functional teams to deliver features on schedule"
+        ]
+    },
+    {
+        "id": "2",
+        "company": "Digital Solutions Ltd.",
+        "position": "Full Stack Developer",
+        "startDate": "Mar 2020",
+        "endDate": "Dec 2021",
+        "description": "Developed and maintained full-stack applications using modern web technologies.",
+        "responsibilities": [
+            "Built RESTful APIs using Node.js and Express",
+            "Created responsive web interfaces with React and Vue.js",
+            "Optimized database queries improving performance by 40%",
+            "Integrated third-party services and payment gateways"
+        ]
+    },
+    {
+        "id": "3",
+        "company": "StartupHub",
+        "position": "Junior Software Engineer",
+        "startDate": "Jun 2018",
+        "endDate": "Feb 2020",
+        "description": "Started career developing web applications and mobile prototypes for startup clients.",
+        "responsibilities": [
+            "Developed features for client web applications",
+            "Created mobile app prototypes using Flutter",
+            "Participated in agile development processes",
+            "Assisted in system design and architecture discussions"
+        ]
+    }
+]
